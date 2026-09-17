@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   
-  <title>{{ site.data.profile.name }} | {{ site.data.profile.role }}</title>
+  <title>{{ site.data.profile.name }} ({{ site.data.profile.name_en }}) | {{ site.data.profile.role }}</title>
   <meta name="description" content="{{ site.data.profile.tagline }} - {{ site.description }}">
   <meta name="author" content="{{ site.data.profile.name }}">
-  <meta name="keywords" content="AI Engineer, Machine Learning, Data Engineer, Deep Learning, MLOps, PyTorch, LLM, RAG, Portfolio, 임병완, 인공지능 엔지니어">
+  <meta name="keywords" content="AI Engineer, Machine Learning, Low-Level Vision, Diffusion Models, Super-Resolution, Denoising, MLOps, PyTorch, 임병완, Byung Wan Lim">
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="{{ site.url }}{{ site.baseurl }}/">
-  <meta property="og:title" content="{{ site.data.profile.name }} | {{ site.data.profile.role }}">
+  <meta property="og:title" content="{{ site.data.profile.name }} ({{ site.data.profile.name_en }}) | {{ site.data.profile.role }}">
   <meta property="og:description" content="{{ site.data.profile.tagline }}">
   
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ site.data.profile.name }} | {{ site.data.profile.role }}">
+  <meta name="twitter:title" content="{{ site.data.profile.name }} ({{ site.data.profile.name_en }}) | {{ site.data.profile.role }}">
   <meta name="twitter:description" content="{{ site.data.profile.tagline }}">
 
   <!-- Fonts & Icons -->
@@ -30,9 +30,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20260823_3">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20260917_1">
 
-  <!-- Theme init script to ensure Dark Mode default -->
+  <!-- Theme & Language init script to prevent FOUC -->
   <script>
     (function() {
       // Clean up legacy key to prevent old light mode cache
@@ -41,6 +41,9 @@
       }
       var theme = localStorage.getItem('theme-preference') || 'dark';
       document.documentElement.setAttribute('data-theme', theme);
+
+      var lang = localStorage.getItem('lang-preference') || 'ko';
+      document.documentElement.setAttribute('lang', lang);
     })();
   </script>
 </head>
@@ -77,22 +80,38 @@
       </div>
 
       <div class="modal-section">
-        <h4 class="modal-section-title"><i class="fa-solid fa-triangle-exclamation"></i> 문제 정의 & 배경 (Problem)</h4>
+        <h4 class="modal-section-title">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <span class="lang-ko">문제 정의 & 배경 (Problem)</span>
+          <span class="lang-en">Problem Definition & Background</span>
+        </h4>
         <p id="modal-problem" class="modal-text"></p>
       </div>
 
       <div class="modal-section">
-        <h4 class="modal-section-title"><i class="fa-solid fa-lightbulb"></i> 해결 방안 & 핵심 구현 (Solution)</h4>
+        <h4 class="modal-section-title">
+          <i class="fa-solid fa-lightbulb"></i>
+          <span class="lang-ko">해결 방안 & 핵심 구현 (Solution)</span>
+          <span class="lang-en">Methodology & Key Solutions</span>
+        </h4>
         <p id="modal-solution" class="modal-text"></p>
       </div>
 
       <div class="modal-section">
-        <h4 class="modal-section-title"><i class="fa-solid fa-diagram-project"></i> 시스템 아키텍처 (Architecture Flow)</h4>
+        <h4 class="modal-section-title">
+          <i class="fa-solid fa-diagram-project"></i>
+          <span class="lang-ko">시스템 아키텍처 (Architecture Flow)</span>
+          <span class="lang-en">System Architecture Flow</span>
+        </h4>
         <div id="modal-architecture" class="architecture-diagram-box"></div>
       </div>
 
       <div id="modal-figure-section" class="modal-section" style="display: none;">
-        <h4 class="modal-section-title"><i class="fa-solid fa-image"></i> 핵심 시각 연구 자료 (Key Visual / Teaser)</h4>
+        <h4 class="modal-section-title">
+          <i class="fa-solid fa-image"></i>
+          <span class="lang-ko">핵심 시각 연구 자료 (Key Visual / Teaser)</span>
+          <span class="lang-en">Key Visual & Research Figure</span>
+        </h4>
         <div class="modal-image-container">
           <img id="modal-image" src="" alt="Project Visual Teaser" class="modal-teaser-img">
           <p id="modal-image-caption" class="modal-image-caption"></p>
@@ -100,16 +119,24 @@
       </div>
 
       <div class="modal-section">
-        <h4 class="modal-section-title"><i class="fa-solid fa-chart-line"></i> 주요 정량적 성과 & 비즈니스 임팩트 (Results)</h4>
+        <h4 class="modal-section-title">
+          <i class="fa-solid fa-chart-line"></i>
+          <span class="lang-ko">주요 정량적 성과 & 비즈니스 임팩트 (Results)</span>
+          <span class="lang-en">Key Quantitative Results & Impact</span>
+        </h4>
         <ul id="modal-results" class="modal-results-list"></ul>
       </div>
 
       <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
         <a id="modal-paper-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-          <i class="fa-solid fa-file-lines"></i> 논문 보기 (arXiv)
+          <i class="fa-solid fa-file-lines"></i>
+          <span class="lang-ko">논문 보기 (arXiv)</span>
+          <span class="lang-en">View Paper (arXiv)</span>
         </a>
         <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
-          <i class="fa-brands fa-github"></i> GitHub 저장소 보기
+          <i class="fa-brands fa-github"></i>
+          <span class="lang-ko">GitHub 저장소 보기</span>
+          <span class="lang-en">View GitHub Repository</span>
         </a>
       </div>
     </div>
@@ -122,6 +149,6 @@
   </div>
 
   <!-- Scripts -->
-  <script src="{{ '/assets/js/main.js' | relative_url }}?v=20260823_2"></script>
+  <script src="{{ '/assets/js/main.js' | relative_url }}?v=20260917_1"></script>
 </body>
 </html>

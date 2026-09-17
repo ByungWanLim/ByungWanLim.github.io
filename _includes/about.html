@@ -5,23 +5,42 @@
         <i class="fa-solid fa-user-astronaut"></i>
         <span>About Me</span>
       </div>
-      <h2 class="section-title">비즈니스 가치를 극대화하는 <br><span class="gradient-text">실용주의 AI & 데이터 엔지니어</span></h2>
-      <p class="section-desc">
+      <h2 class="section-title">
+        <span class="lang-ko">비즈니스 가치를 극대화하는 <br><span class="gradient-text">실용주의 AI & 컴퓨터 비전 연구원</span></span>
+        <span class="lang-en">Bridging Generative Vision Theory <br><span class="gradient-text">with Practical AI Engineering</span></span>
+      </h2>
+      <p class="section-desc lang-ko">
         연구실 프로토타입에 머무르지 않고, 실제 현장에 안정적으로 서빙되는 고가용성 ML 시스템을 구축합니다.
+      </p>
+      <p class="section-desc lang-en">
+        Going beyond laboratory prototypes to engineer scalable, low-latency, and production-ready machine learning systems.
       </p>
     </div>
 
     <div class="about-grid">
       <div class="about-text">
-        <p>
-          {{ site.data.profile.bio }}
-        </p>
-        <p>
-          복잡한 머신러닝 알고리즘의 본질을 이해하고, 이를 프로덕션 환경의 실시간성(Low Latency)과 확장성(Scalability) 요건에 맞게 엔지니어링하는 과정에서 가장 큰 성취감을 느낍니다.
-        </p>
-        <p>
-          팀 내 동료들과 투명하게 실험 결과를 공유하고, MLOps 자동화 파이프라인을 구축하여 전체 엔지니어링 생산성을 끌어올리는 협업 문화를 지향합니다.
-        </p>
+        <div class="lang-ko">
+          <p>
+            {{ site.data.profile.bio }}
+          </p>
+          <p>
+            복잡한 머신러닝 알고리즘의 본질을 이해하고, 이를 프로덕션 환경의 실시간성(Low Latency)과 확장성(Scalability) 요건에 맞게 엔지니어링하는 과정에서 가장 큰 성취감을 느낍니다.
+          </p>
+          <p>
+            팀 내 동료들과 투명하게 실험 결과를 공유하고, MLOps 자동화 파이프라인을 구축하여 전체 엔지니어링 생산성을 끌어올리는 협업 문화를 지향합니다.
+          </p>
+        </div>
+        <div class="lang-en">
+          <p>
+            {{ site.data.profile.bio_en }}
+          </p>
+          <p>
+            I find the greatest fulfillment in grasping the mathematical essence of complex ML algorithms and engineering them to meet rigorous real-world demands for low latency and distributed scalability.
+          </p>
+          <p>
+            I am committed to a culture of engineering excellence—openly sharing experimental insights and building automated MLOps pipelines to maximize team productivity.
+          </p>
+        </div>
       </div>
 
       <div class="about-cards">
@@ -30,8 +49,12 @@
           <div class="competency-icon">
             <i class="{{ comp.icon }}"></i>
           </div>
-          <h3 class="competency-title">{{ comp.title }}</h3>
-          <p class="competency-desc">{{ comp.desc }}</p>
+          <h3 class="competency-title">
+            <span class="lang-ko">{{ comp.title }}</span>
+            <span class="lang-en">{{ comp.title_en | default: comp.title }}</span>
+          </h3>
+          <p class="competency-desc lang-ko">{{ comp.desc }}</p>
+          <p class="competency-desc lang-en">{{ comp.desc_en | default: comp.desc }}</p>
         </div>
         {% endfor %}
       </div>

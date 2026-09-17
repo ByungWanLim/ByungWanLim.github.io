@@ -5,9 +5,15 @@
         <i class="fa-solid fa-layer-group"></i>
         <span>Technical Arsenal</span>
       </div>
-      <h2 class="section-title">전문 기술 스택 & <span class="gradient-text">엔지니어링 역량</span></h2>
-      <p class="section-desc">
+      <h2 class="section-title">
+        <span class="lang-ko">전문 기술 스택 & <span class="gradient-text">엔지니어링 역량</span></span>
+        <span class="lang-en">Technical Stack & <span class="gradient-text">Engineering Arsenal</span></span>
+      </h2>
+      <p class="section-desc lang-ko">
         딥러닝 프레임워크부터 분산 학습, 대규모 데이터 처리까지 연구와 실무에서 즉시 활용 가능한 핵심 기술셋입니다.
+      </p>
+      <p class="section-desc lang-en">
+        From cutting-edge deep learning frameworks and distributed training to high-performance vector retrieval and MLOps infrastructure.
       </p>
     </div>
 
@@ -18,7 +24,10 @@
           <div class="skill-category-icon">
             <i class="{{ category.icon }}"></i>
           </div>
-          <h3 class="skill-category-title">{{ category.name }}</h3>
+          <h3 class="skill-category-title">
+            <span class="lang-ko">{{ category.name }}</span>
+            <span class="lang-en">{{ category.name_en | default: category.name }}</span>
+          </h3>
         </div>
 
         <div class="skills-list">
@@ -31,7 +40,8 @@
             <div class="skill-progress-bar">
               <div class="skill-progress-fill" style="width: {{ skill.percentage }}%;"></div>
             </div>
-            <p class="skill-detail-desc">{{ skill.desc }}</p>
+            <p class="skill-detail-desc lang-ko">{{ skill.desc }}</p>
+            <p class="skill-detail-desc lang-en">{{ skill.desc_en | default: skill.desc }}</p>
           </div>
           {% endfor %}
         </div>

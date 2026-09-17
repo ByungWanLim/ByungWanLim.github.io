@@ -5,9 +5,15 @@
         <i class="fa-solid fa-graduation-cap"></i>
         <span>Career & Credentials</span>
       </div>
-      <h2 class="section-title">연구 경력, 학력 및 <span class="gradient-text">수상 실적</span></h2>
-      <p class="section-desc">
+      <h2 class="section-title">
+        <span class="lang-ko">연구 경력, 학력 및 <span class="gradient-text">수상 실적</span></span>
+        <span class="lang-en">Research Experience, Education & <span class="gradient-text">Honors</span></span>
+      </h2>
+      <p class="section-desc lang-ko">
         연구실과 학계, 산업 현장을 아우르며 지속적으로 증명해 온 연구 역량과 학업 성과입니다.
+      </p>
+      <p class="section-desc lang-en">
+        Proven research performance, academic excellence, and technical achievements across academia and industry.
       </p>
     </div>
 
@@ -16,18 +22,31 @@
       <div class="timeline-column">
         <h3 class="timeline-column-title">
           <i class="fa-solid fa-flask-vial" style="color: var(--accent-primary);"></i>
-          <span>연구 및 실무 경력</span>
+          <span class="lang-ko">연구 및 실무 경력</span>
+          <span class="lang-en">Research & Experience</span>
         </h3>
         <div class="timeline">
           {% for exp in site.data.experience.work_experience %}
           <div class="timeline-item">
             <div class="timeline-dot"></div>
-            <div class="timeline-period">{{ exp.period }} · {{ exp.location }}</div>
-            <h4 class="timeline-title">{{ exp.role }}</h4>
-            <div class="timeline-subtitle">{{ exp.company }}</div>
-            <p class="timeline-desc">{{ exp.description }}</p>
-            <ul class="timeline-bullets">
+            <div class="timeline-period">{{ exp.period }} · <span class="lang-ko">{{ exp.location }}</span><span class="lang-en">{{ exp.location_en | default: exp.location }}</span></div>
+            <h4 class="timeline-title">
+              <span class="lang-ko">{{ exp.role }}</span>
+              <span class="lang-en">{{ exp.role_en | default: exp.role }}</span>
+            </h4>
+            <div class="timeline-subtitle">
+              <span class="lang-ko">{{ exp.company }}</span>
+              <span class="lang-en">{{ exp.company_en | default: exp.company }}</span>
+            </div>
+            <p class="timeline-desc lang-ko">{{ exp.description }}</p>
+            <p class="timeline-desc lang-en">{{ exp.description_en | default: exp.description }}</p>
+            <ul class="timeline-bullets lang-ko">
               {% for ach in exp.achievements %}
+              <li>{{ ach }}</li>
+              {% endfor %}
+            </ul>
+            <ul class="timeline-bullets lang-en">
+              {% for ach in exp.achievements_en %}
               <li>{{ ach }}</li>
               {% endfor %}
             </ul>
@@ -38,7 +57,8 @@
         <!-- Awards & Honors Section -->
         <h3 class="timeline-column-title" style="margin-top: 3.5rem;">
           <i class="fa-solid fa-trophy" style="color: #f59e0b;"></i>
-          <span>수상 및 경진대회 성과</span>
+          <span class="lang-ko">수상 및 경진대회 성과</span>
+          <span class="lang-en">Awards & Honors</span>
         </h3>
         <div class="awards-vertical-list">
           {% for award in site.data.experience.awards %}
@@ -47,9 +67,17 @@
               <i class="fa-solid fa-award"></i>
             </div>
             <div>
-              <div class="award-org">{{ award.competition }} · {{ award.date }}</div>
-              <h4 class="award-title">{{ award.title }}</h4>
-              <p class="award-desc">{{ award.desc }}</p>
+              <div class="award-org">
+                <span class="lang-ko">{{ award.competition }}</span>
+                <span class="lang-en">{{ award.competition_en | default: award.competition }}</span>
+                · {{ award.date }}
+              </div>
+              <h4 class="award-title">
+                <span class="lang-ko">{{ award.title }}</span>
+                <span class="lang-en">{{ award.title_en | default: award.title }}</span>
+              </h4>
+              <p class="award-desc lang-ko">{{ award.desc }}</p>
+              <p class="award-desc lang-en">{{ award.desc_en | default: award.desc }}</p>
             </div>
           </div>
           {% endfor %}
@@ -60,17 +88,30 @@
       <div class="timeline-column">
         <h3 class="timeline-column-title">
           <i class="fa-solid fa-university" style="color: var(--accent-secondary);"></i>
-          <span>학력 & 연구실</span>
+          <span class="lang-ko">학력 & 연구실</span>
+          <span class="lang-en">Education & Lab</span>
         </h3>
         <div class="timeline">
           {% for edu in site.data.experience.education %}
           <div class="timeline-item">
             <div class="timeline-dot" style="background: var(--accent-secondary);"></div>
             <div class="timeline-period">{{ edu.period }}</div>
-            <h4 class="timeline-title">{{ edu.degree }}</h4>
-            <div class="timeline-subtitle">{{ edu.school }} <span class="badge" style="margin-left: 0.5rem;">GPA: {{ edu.gpa }}</span></div>
-            <ul class="timeline-bullets">
+            <h4 class="timeline-title">
+              <span class="lang-ko">{{ edu.degree }}</span>
+              <span class="lang-en">{{ edu.degree_en | default: edu.degree }}</span>
+            </h4>
+            <div class="timeline-subtitle">
+              <span class="lang-ko">{{ edu.school }}</span>
+              <span class="lang-en">{{ edu.school_en | default: edu.school }}</span>
+              <span class="badge" style="margin-left: 0.5rem;">GPA: {{ edu.gpa }}</span>
+            </div>
+            <ul class="timeline-bullets lang-ko">
               {% for detail in edu.details %}
+              <li>{{ detail }}</li>
+              {% endfor %}
+            </ul>
+            <ul class="timeline-bullets lang-en">
+              {% for detail in edu.details_en %}
               <li>{{ detail }}</li>
               {% endfor %}
             </ul>
@@ -81,7 +122,8 @@
         <!-- Other Projects list -->
         <h3 class="timeline-column-title" style="margin-top: 3.5rem;">
           <i class="fa-solid fa-diagram-project" style="color: var(--accent-tertiary);"></i>
-          <span>기타 연구 & 엔지니어링 프로젝트</span>
+          <span class="lang-ko">기타 연구 & 엔지니어링 프로젝트</span>
+          <span class="lang-en">Additional Research & Projects</span>
         </h3>
         <div class="personal-projects-list">
           {% for p in site.data.experience.personal_projects %}
@@ -100,7 +142,8 @@
                   {% else %}{{ forloop.index }}.
                 {% endcase %}
               </span>
-              <span>{{ p.title }}</span>
+              <span class="lang-ko">{{ p.title }}</span>
+              <span class="lang-en">{{ p.title_en | default: p.title }}</span>
             </div>
             <div class="personal-project-period">{{ p.period }}</div>
           </div>

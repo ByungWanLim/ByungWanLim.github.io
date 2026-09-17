@@ -339,6 +339,71 @@ h1, h2, h3, h4, h5, h6 {
   transform: rotate(15deg);
 }
 
+/* Language Switcher */
+.lang-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  height: 38px;
+  padding: 0 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  font-family: var(--font-mono, monospace);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+  background: var(--bg-tertiary);
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  user-select: none;
+  line-height: 1;
+}
+
+.lang-toggle-btn:hover {
+  color: var(--text-primary);
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 12px rgba(99, 102, 241, 0.2);
+}
+
+.lang-opt {
+  transition: color var(--transition-fast), font-weight var(--transition-fast), opacity var(--transition-fast);
+}
+
+.lang-separator {
+  opacity: 0.35;
+  font-size: 0.7rem;
+}
+
+html[lang="ko"] .lang-opt-ko {
+  color: var(--accent-primary);
+  font-weight: 700;
+}
+
+html[lang="ko"] .lang-opt-en {
+  opacity: 0.5;
+  color: var(--text-secondary);
+}
+
+html[lang="en"] .lang-opt-en {
+  color: var(--accent-primary);
+  font-weight: 700;
+}
+
+html[lang="en"] .lang-opt-ko {
+  opacity: 0.5;
+  color: var(--text-secondary);
+}
+
+/* Language Content Display Rules */
+html[lang="ko"] .lang-en {
+  display: none !important;
+}
+
+html[lang="en"] .lang-ko {
+  display: none !important;
+}
+
 .mobile-menu-toggle {
   display: none;
   font-size: 1.4rem;

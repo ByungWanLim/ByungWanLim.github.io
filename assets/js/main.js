@@ -3,6 +3,7 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initLanguageToggle();
   initThemeToggle();
   initHeaderScroll();
   initScrollSpy();
@@ -11,6 +12,47 @@ document.addEventListener('DOMContentLoaded', () => {
   initProjectModal();
   initEmailCopy();
 });
+
+/* --------------------------------------------------------------------------
+   0. Language Toggle (Korean / English)
+   -------------------------------------------------------------------------- */
+function initLanguageToggle() {
+  const langToggleBtn = document.getElementById('lang-toggle-btn');
+  const savedLang = localStorage.getItem('lang-preference') || 'ko';
+  
+  setLanguage(savedLang);
+
+  if (langToggleBtn) {
+    langToggleBtn.addEventListener('click', () => {
+      const currentLang = document.documentElement.getAttribute('lang') || 'ko';
+      const newLang = currentLang === 'ko' ? 'en' : 'ko';
+      setLanguage(newLang);
+    });
+  }
+
+  function setLanguage(lang) {
+    document.documentElement.setAttribute('lang', lang);
+    localStorage.setItem('lang-preference', lang);
+
+    if (langToggleBtn) {
+      langToggleBtn.setAttribute('title', lang === 'ko' ? '한국어 / English' : 'English / Korean');
+      langToggleBtn.setAttribute('aria-label', lang === 'ko' ? '영문 버전으로 전환' : 'Switch to Korean');
+    }
+
+    const themeToggleBtn = document.getElementById('theme-toggle-btn');
+    if (themeToggleBtn) {
+      themeToggleBtn.setAttribute('title', lang === 'ko' ? '테마 변경' : 'Toggle Dark/Light Mode');
+    }
+
+    // Refresh modal if open
+    const modalOverlay = document.getElementById('project-modal');
+    if (modalOverlay && modalOverlay.classList.contains('active') && window.currentModalProject) {
+      if (typeof window.populateModalWithCurrentLang === 'function') {
+        window.populateModalWithCurrentLang();
+      }
+    }
+  }
+}
 
 /* --------------------------------------------------------------------------
    1. Theme Toggle (Dark / Light Mode)
@@ -165,6 +207,13 @@ function initProjectModal() {
 
   if (!modalOverlay) return;
 
+  window.currentModalProject = null;
+  window.populateModalWithCurrentLang = function() {
+    if (window.currentModalProject) {
+      populateModal(window.currentModalProject);
+    }
+  };
+
   // Helper: open modal from any card trigger
   function openModalFromCard(card) {
     if (!card) return;
@@ -172,6 +221,7 @@ function initProjectModal() {
     if (!dataScript) return;
     try {
       const project = JSON.parse(dataScript.textContent);
+      window.currentModalProject = project;
       populateModal(project);
       modalOverlay.classList.add('active');
       document.body.style.overflow = 'hidden';
@@ -204,6 +254,7 @@ function initProjectModal() {
   function closeModal() {
     modalOverlay.classList.remove('active');
     document.body.style.overflow = '';
+    window.currentModalProject = null;
   }
 
   if (modalCloseBtn) {
@@ -223,12 +274,22 @@ function initProjectModal() {
   });
 
   function populateModal(p) {
-    document.getElementById('modal-badge').textContent = p.badge || p.category;
-    document.getElementById('modal-title').textContent = p.title;
-    document.getElementById('modal-subtitle').textContent = `${p.subtitle} (${p.period})`;
-    document.getElementById('modal-problem').innerHTML = p.details.problem;
-    document.getElementById('modal-solution').innerHTML = p.details.solution;
-    document.getElementById('modal-architecture').textContent = p.details.architecture;
+    const isEn = document.documentElement.getAttribute('lang') === 'en';
+
+    document.getElementById('modal-badge').textContent = (isEn && p.badge_en) ? p.badge_en : (p.badge || p.category);
+    document.getElementById('modal-title').textContent = (isEn && p.title_en) ? p.title_en : p.title;
+    
+    const subtitle = (isEn && p.subtitle_en) ? p.subtitle_en : p.subtitle;
+    document.getElementById('modal-subtitle').textContent = `${subtitle} (${p.period})`;
+
+    const problemText = (isEn && p.details.problem_en) ? p.details.problem_en : p.details.problem;
+    document.getElementById('modal-problem').innerHTML = problemText;
+
+    const solutionText = (isEn && p.details.solution_en) ? p.details.solution_en : p.details.solution;
+    document.getElementById('modal-solution').innerHTML = solutionText;
+
+    const archText = (isEn && p.details.architecture_en) ? p.details.architecture_en : p.details.architecture;
+    document.getElementById('modal-architecture').textContent = archText;
     
     // Visual Teaser Figure
     const figureSection = document.getElementById('modal-figure-section');
@@ -237,8 +298,8 @@ function initProjectModal() {
     if (figureSection && modalImg && modalCaption) {
       if (p.teaser_image) {
         modalImg.src = p.teaser_image;
-        modalImg.alt = p.title;
-        modalCaption.textContent = p.teaser_caption || '';
+        modalImg.alt = (isEn && p.title_en) ? p.title_en : p.title;
+        modalCaption.textContent = (isEn && p.teaser_caption_en) ? p.teaser_caption_en : (p.teaser_caption || '');
         figureSection.style.display = 'block';
       } else {
         figureSection.style.display = 'none';
@@ -248,8 +309,9 @@ function initProjectModal() {
     // Results list
     const resultsContainer = document.getElementById('modal-results');
     resultsContainer.innerHTML = '';
-    if (p.details.results && p.details.results.length) {
-      p.details.results.forEach(res => {
+    const resultsList = (isEn && p.details.results_en) ? p.details.results_en : p.details.results;
+    if (resultsList && resultsList.length) {
+      resultsList.forEach(res => {
         const li = document.createElement('li');
         li.textContent = res;
         resultsContainer.appendChild(li);
@@ -289,10 +351,14 @@ function initEmailCopy() {
   if (!copyBtn) return;
 
   copyBtn.addEventListener('click', () => {
-    const email = copyBtn.getAttribute('data-email') || 'byungwan.lim@gmail.com';
+    const email = copyBtn.getAttribute('data-email') || 'pook0612@hanyang.ac.kr';
+    const isEn = document.documentElement.getAttribute('lang') === 'en';
+    const successMsg = isEn 
+      ? `Email address copied to clipboard! (${email})` 
+      : `이메일 주소가 클립보드에 복사되었습니다! (${email})`;
     
     navigator.clipboard.writeText(email).then(() => {
-      showToast('이메일 주소가 클립보드에 복사되었습니다! (' + email + ')');
+      showToast(successMsg);
     }).catch(err => {
       // Fallback
       const textArea = document.createElement('textarea');
@@ -301,7 +367,7 @@ function initEmailCopy() {
       textArea.select();
       document.execCommand('copy');
       document.body.removeChild(textArea);
-      showToast('이메일 주소가 클립보드에 복사되었습니다!');
+      showToast(successMsg);
     });
   });
 

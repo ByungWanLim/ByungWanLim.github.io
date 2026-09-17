@@ -6,8 +6,11 @@
         <span>Research & Engineering</span>
       </div>
       <h2 class="section-title">Publication & <span class="gradient-text">Projects.</span></h2>
-      <p class="section-desc">
+      <p class="section-desc lang-ko">
         국제 최고 권위 학회(ECCV) 게재 논문부터 대규모 멀티모달 생성 모델 및 실세계 복원 엔지니어링 프로젝트입니다.
+      </p>
+      <p class="section-desc lang-en">
+        From top-tier international conference (ECCV) publications to large-scale multimodal generative models and real-world restoration systems.
       </p>
     </div>
 
@@ -23,17 +26,26 @@
             <span class="project-period">{{ project.period }}</span>
           </div>
 
-          {% if project.id == 'yeti' %}
-          <span class="badge badge-eccv" style="margin-bottom: 0.6rem;">{{ project.badge }}</span>
-          {% else %}
-          <span class="badge" style="margin-bottom: 0.6rem;">{{ project.badge }}</span>
-          {% endif %}
-          <h3 class="project-title">{{ project.title }}</h3>
-          <div class="project-subtitle">{{ project.subtitle }}</div>
-          <p class="project-desc">{{ project.short_desc }}</p>
+          <span class="badge {% if project.id == 'yeti' %}badge-eccv{% endif %}" style="margin-bottom: 0.6rem;">
+            <span class="lang-ko">{{ project.badge }}</span>
+            <span class="lang-en">{{ project.badge_en | default: project.badge }}</span>
+          </span>
+
+          <h3 class="project-title">
+            <span class="lang-ko">{{ project.title }}</span>
+            <span class="lang-en">{{ project.title_en | default: project.title }}</span>
+          </h3>
+          <div class="project-subtitle">
+            <span class="lang-ko">{{ project.subtitle }}</span>
+            <span class="lang-en">{{ project.subtitle_en | default: project.subtitle }}</span>
+          </div>
+          <p class="project-desc">
+            <span class="lang-ko">{{ project.short_desc }}</span>
+            <span class="lang-en">{{ project.short_desc_en | default: project.short_desc }}</span>
+          </p>
 
           {% if project.teaser_image %}
-          <div class="project-card-teaser-wrapper project-teaser-click" role="button" tabindex="0" aria-label="연구 상세 분석 보기" title="클릭하여 상세 분석 보기">
+          <div class="project-card-teaser-wrapper project-teaser-click" role="button" tabindex="0" aria-label="연구 상세 분석 보기 / View Details" title="클릭하여 상세 분석 보기 / Click to view details">
             <img src="{{ project.teaser_image | relative_url }}" alt="{{ project.title }}" class="project-card-teaser-img" loading="lazy">
             <div class="project-card-teaser-badge">🔍</div>
           </div>
@@ -43,8 +55,14 @@
           <div class="project-metrics-row">
             {% for metric in project.metrics %}
             <div class="metric-col">
-              <div class="metric-val">{{ metric.value }}</div>
-              <div class="metric-lbl">{{ metric.label }}</div>
+              <div class="metric-val">
+                <span class="lang-ko">{{ metric.value }}</span>
+                <span class="lang-en">{{ metric.value_en | default: metric.value }}</span>
+              </div>
+              <div class="metric-lbl">
+                <span class="lang-ko">{{ metric.label }}</span>
+                <span class="lang-en">{{ metric.label_en | default: metric.label }}</span>
+              </div>
             </div>
             {% endfor %}
           </div>
@@ -61,17 +79,18 @@
           <!-- Bottom Actions -->
           <div class="project-bottom-actions">
             <button type="button" class="project-detail-btn" aria-label="프로젝트 상세 보기">
-              <span>문제 해결 상세 분석</span>
+              <span class="lang-ko">문제 해결 상세 분석</span>
+              <span class="lang-en">Detailed Analysis</span>
               <i class="fa-solid fa-arrow-right"></i>
             </button>
             <div class="project-links">
               {% if project.links.paper and project.links.paper != '#' and project.links.paper != '' %}
-              <a href="{{ project.links.paper }}" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="arXiv 논문 보기 (PDF/Abstract)">
+              <a href="{{ project.links.paper }}" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="arXiv 논문 보기 / Paper">
                 <i class="fa-solid fa-file-lines"></i>
               </a>
               {% endif %}
               {% if project.id == 'yeti' and project.links.github and project.links.github != '#' and project.links.github != '' %}
-              <a href="{{ project.links.github }}" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="GitHub Code 저장소">
+              <a href="{{ project.links.github }}" target="_blank" rel="noopener noreferrer" class="project-link-btn" title="GitHub Code 저장소 / Code">
                 <i class="fa-brands fa-github"></i>
               </a>
               {% endif %}
@@ -84,17 +103,26 @@
           {
             "id": {{ project.id | jsonify }},
             "title": {{ project.title | jsonify }},
+            "title_en": {{ project.title_en | default: project.title | jsonify }},
             "subtitle": {{ project.subtitle | jsonify }},
+            "subtitle_en": {{ project.subtitle_en | default: project.subtitle | jsonify }},
             "category": {{ project.category | jsonify }},
+            "category_en": {{ project.category_en | default: project.category | jsonify }},
             "badge": {{ project.badge | jsonify }},
+            "badge_en": {{ project.badge_en | default: project.badge | jsonify }},
             "period": {{ project.period | jsonify }},
             "teaser_image": {{ project.teaser_image | relative_url | jsonify }},
             "teaser_caption": {{ project.teaser_caption | jsonify }},
+            "teaser_caption_en": {{ project.teaser_caption_en | default: project.teaser_caption | jsonify }},
             "details": {
               "problem": {{ project.details.problem | jsonify }},
+              "problem_en": {{ project.details.problem_en | default: project.details.problem | jsonify }},
               "solution": {{ project.details.solution | jsonify }},
+              "solution_en": {{ project.details.solution_en | default: project.details.solution | jsonify }},
               "architecture": {{ project.details.architecture | jsonify }},
-              "results": {{ project.details.results | jsonify }}
+              "architecture_en": {{ project.details.architecture_en | default: project.details.architecture | jsonify }},
+              "results": {{ project.details.results | jsonify }},
+              "results_en": {{ project.details.results_en | default: project.details.results | jsonify }}
             },
             "links": {
               "paper": {{ project.links.paper | jsonify }},

@@ -6,7 +6,8 @@
         <!-- Top Status Badge -->
         <div class="hero-badge-live">
           <span class="pulse-dot"></span>
-          <span>{{ site.data.profile.status_badge | default: "Kakao · Multimodal LLM Research" }}</span>
+          <span class="lang-ko">{{ site.data.profile.status_badge }}</span>
+          <span class="lang-en">{{ site.data.profile.status_badge_en | default: site.data.profile.status_badge }}</span>
         </div>
 
         <!-- Profile Header -->
@@ -19,24 +20,28 @@
           {% endif %}
           <div class="hero-profile-info">
             <h1 class="hero-title">
-              <span class="gradient-text">{{ site.data.profile.name }}</span>
-              <span class="hero-name-en">({{ site.data.profile.name_en }})</span>
+              <span class="gradient-text lang-ko">{{ site.data.profile.name }}</span>
+              <span class="hero-name-en lang-ko">({{ site.data.profile.name_en }})</span>
+              <span class="gradient-text lang-en">{{ site.data.profile.name_en }}</span>
             </h1>
             <div class="hero-affiliation">
               <i class="fa-solid fa-graduation-cap" style="color: var(--accent-primary);"></i>
-              <span>{{ site.data.profile.affiliation }}</span>
+              <span class="lang-ko">{{ site.data.profile.affiliation }}</span>
+              <span class="lang-en">{{ site.data.profile.affiliation_en }}</span>
             </div>
           </div>
         </div>
 
         <!-- Role Title (Sans-serif & Middle Dot) -->
         <div class="hero-role-title">
-          {{ site.data.profile.role }}
+          <span class="lang-ko">{{ site.data.profile.role }}</span>
+          <span class="lang-en">{{ site.data.profile.role_en | default: site.data.profile.role }}</span>
         </div>
 
         <!-- Tagline / Bio Summary -->
         <p class="hero-description">
-          {{ site.data.profile.tagline }}
+          <span class="lang-ko">{{ site.data.profile.tagline }}</span>
+          <span class="lang-en">{{ site.data.profile.tagline_en | default: site.data.profile.tagline }}</span>
         </p>
 
         <!-- Credentials 2-Column Grid -->
@@ -45,14 +50,23 @@
             <div class="hero-cred-icon"><i class="fa-solid fa-graduation-cap"></i></div>
             <div class="hero-cred-body">
               <div class="hero-cred-val">4.14 / 4.5 GPA</div>
-              <div class="hero-cred-lbl">한양대 컴퓨터소프트웨어학과 석사</div>
+              <div class="hero-cred-lbl">
+                <span class="lang-ko">한양대 컴퓨터소프트웨어학과 석사</span>
+                <span class="lang-en">M.S. in Computer Science, Hanyang Univ.</span>
+              </div>
             </div>
           </div>
           <div class="hero-cred-card">
             <div class="hero-cred-icon"><i class="fa-solid fa-landmark"></i></div>
             <div class="hero-cred-body">
-              <div class="hero-cred-val">Top-Tier AI 학회</div>
-              <div class="hero-cred-lbl">ECCV 2026 주저자 연구 게재</div>
+              <div class="hero-cred-val">
+                <span class="lang-ko">Top-Tier AI 학회</span>
+                <span class="lang-en">Top-Tier AI Conf</span>
+              </div>
+              <div class="hero-cred-lbl">
+                <span class="lang-ko">ECCV 2026 주저자 연구 게재</span>
+                <span class="lang-en">ECCV 2026 Lead-Author Publication</span>
+              </div>
             </div>
           </div>
         </div>
@@ -63,7 +77,8 @@
           <div class="hero-action-buttons">
             <a href="#experience" class="hero-dark-btn">
               <i class="fa-solid fa-graduation-cap"></i>
-              <span>연구 경력 & 학력</span>
+              <span class="lang-ko">연구 경력 & 학력</span>
+              <span class="lang-en">Experience & Education</span>
             </a>
           </div>
 
@@ -98,7 +113,10 @@
           <!-- Paper Info -->
           <div class="showcase-paper-info">
             <h3 class="showcase-paper-title">YeTI: You Only Need Two Noisy Images for Real-World sRGB Noise Generation</h3>
-            <p class="showcase-paper-desc">Clean 정답 영상 없이 단 2장의 버스트 영상으로 실제 센서 노이즈를 완벽 분리 및 합성하는 SOTA 프레임워크</p>
+            <p class="showcase-paper-desc">
+              <span class="lang-ko">Clean 정답 영상 없이 단 2장의 버스트 영상으로 실제 센서 노이즈를 완벽 분리 및 합성하는 SOTA 프레임워크</span>
+              <span class="lang-en">A SOTA framework disentangling and synthesizing real sensor noise from just two burst images without clean ground truth</span>
+            </p>
           </div>
 
           <!-- Core Research Spectrum -->
@@ -118,7 +136,8 @@
           <!-- Full Width CTA Button -->
           <div class="showcase-cta-container">
             <a href="#projects" class="showcase-cta-btn">
-              <span>Publication & Projects 보기 ↓</span>
+              <span class="lang-ko">Publication & Projects 보기 ↓</span>
+              <span class="lang-en">View Publication & Projects ↓</span>
             </a>
           </div>
         </div>

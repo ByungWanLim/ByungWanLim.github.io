@@ -1,60 +1,75 @@
 categories:
   - name: "Deep Learning & Vision AI"
+    name_en: "Deep Learning & Vision AI"
     icon: "fa-solid fa-brain"
     skills:
       - name: "PyTorch & PyTorch Lightning"
         level: "Expert"
         percentage: 96
         desc: "Custom Layers, Multi-GPU Distributed Training (DDP), Checkpointing, Mixed-Precision"
+        desc_en: "Custom Layers, Multi-GPU Distributed Training (DDP), Checkpointing, Mixed-Precision"
       - name: "Diffusion & Generative Models"
         level: "Expert"
         percentage: 94
         desc: "Latent Diffusion (LDM), Stable Diffusion v2.1, ControlNet, 1-step Consistency Model, Conditional DiT"
+        desc_en: "Latent Diffusion (LDM), Stable Diffusion v2.1, ControlNet, 1-step Consistency Model, Conditional DiT"
       - name: "Multi-Modal & Vision-Language"
         level: "Expert"
         percentage: 92
         desc: "CLIP (ViT-H/14), OpenCLIP, BLIP-2, Routed Cross-Attention, Multi-token Generator"
+        desc_en: "CLIP (ViT-H/14), OpenCLIP, BLIP-2, Routed Cross-Attention, Multi-token Generator"
       - name: "Image Restoration & Super-Resolution"
         level: "Master"
         percentage: 98
-        desc: "Extreme-scale x16 SR, Real-world sRGB Denoising, DAKC Unified Restoration (Denoise/Derain/Dehaze)"
+        desc: "Extreme-scale x16 SR, Real-world sRGB Denoising, DAKC 통합 이미지 복원(Denoise/Derain/Dehaze)"
+        desc_en: "Extreme-scale 16x SR, Real-world sRGB Denoising, DAKC Unified Restoration (Denoise/Derain/Dehaze)"
 
   - name: "MLOps, Tools & Infrastructure"
+    name_en: "MLOps, Tools & Infrastructure"
     icon: "fa-solid fa-server"
     skills:
       - name: "Weights & Biases (W&B)"
         level: "Expert"
         percentage: 92
         desc: "실험 하이퍼파라미터 추적, 모델 아티팩트 관리, 멀티 GPU 로깅 파이프라인 자동화"
+        desc_en: "Hyperparameter tracking, model artifact versioning, automated multi-GPU logging pipelines"
       - name: "Multi-GPU Distributed Computing"
         level: "Advanced"
         percentage: 90
         desc: "8x NVIDIA RTX A6000 클러스터 환경 최적화, 메모리 절감 및 병렬 분산 학습"
+        desc_en: "8x NVIDIA RTX A6000 cluster optimization, memory footprint reduction & distributed parallel training"
       - name: "Faiss & Vector Retrieval"
         level: "Advanced"
         percentage: 90
         desc: "GPU/CPU Faiss HNSW & Flat Inner-Product 기반 80만 장 규모 초고속 이미지 벡터 검색"
+        desc_en: "Sub-millisecond vector retrieval over 800k gallery images using GPU/CPU Faiss HNSW & Flat Inner-Product"
       - name: "Docker & Linux / SSH"
         level: "Advanced"
         percentage: 88
         desc: "재현 가능한 딥러닝 연구 환경 컨테이너화, 원격 서버 클러스터 구축 및 자동화 스크립트"
+        desc_en: "Reproducible research containerization, remote server cluster deployment & shell automation"
 
   - name: "Programming & Scientific Computing"
+    name_en: "Programming & Scientific Computing"
     icon: "fa-solid fa-code"
     skills:
       - name: "Python"
         level: "Master"
         percentage: 98
         desc: "객체지향 모듈러 아키텍처, 비동기 I/O, 고속 NumPy/Tensor 벡터 연산 최적화"
+        desc_en: "Object-oriented modular design, asynchronous I/O, vectorized NumPy and Tensor optimizations"
       - name: "C / C++"
         level: "Advanced"
         percentage: 82
         desc: "알고리즘 구현, 임베디드 및 하드웨어 연동 기초, 성능 집약적 연산 처리"
+        desc_en: "Algorithm implementation, embedded & hardware interfacing fundamentals, compute-intensive routines"
       - name: "MATLAB"
         level: "Intermediate"
         percentage: 80
         desc: "신호 처리 및 통계 데이터 시각화, 제어/통신 시뮬레이션 모델링"
+        desc_en: "Signal processing, statistical data visualization, control & communication system modeling"
       - name: "Git & Version Control"
         level: "Expert"
         percentage: 92
         desc: "오픈소스 논문 코드 릴리즈, Git Flow 협업 및 버전 태깅"
+        desc_en: "Open-source research code release, collaborative Git Flow workflows & version tagging"
