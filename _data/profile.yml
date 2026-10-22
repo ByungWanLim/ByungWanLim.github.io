@@ -11,10 +11,10 @@ tagline: "Diffusion 기반 Image Restoration, Extreme-Scale Super-Resolution 및
 tagline_en: "Deep Learning Researcher & AI Engineer specializing in Diffusion-based Image Restoration, Extreme-Scale Super-Resolution, and Real-World Noise Generation Models."
 bio: >
   한양대학교 컴퓨터소프트웨어학과 석사과정(지도교수: 김태현 교수님)에서 Diffusion Models, Generative Priors, Multi-Modal Learning 및 Low-Level Vision(Image Denoising, Super-Resolution, Unified Restoration)을 집중 연구하고 있습니다.
-  ECCV 2026 논문(YeTI, 공동1저자)과 Extreme-Scale SR 연구(TigerESR) 등 이론적 모델 설계부터 대규모 Multi-GPU 분산 학습 및 프로덕션 수준의 MLOps 파이프라인 구축까지 전 과정을 주도해왔습니다.
+  ECCV 2026 논문(YeTI, 공동1저자)과 Extreme-Scale SR 연구(ACK 2025 우수논문상) 등 이론적 모델 설계부터 대규모 Multi-GPU 분산 학습 및 프로덕션 수준의 MLOps 파이프라인 구축까지 전 과정을 주도해왔습니다.
 bio_en: >
   As a Master's student in the Department of Computer Science at Hanyang University (Advised by Prof. Tae Hyun Kim), I conduct in-depth research on Diffusion Models, Generative Priors, Multi-Modal Learning, and Low-Level Vision (Image Denoising, Super-Resolution, Unified Restoration).
-  I have spearheaded end-to-end research pipelines from theoretical model design to large-scale multi-GPU distributed training and production MLOps, including an ECCV 2026 publication (YeTI, Co-First Author) and extreme-scale SR (TigerESR).
+  I have spearheaded end-to-end research pipelines from theoretical model design to large-scale multi-GPU distributed training and production MLOps, including an ECCV 2026 publication (YeTI, Co-First Author) and extreme-scale SR research (ACK 2025 Outstanding Paper Award).
 
 location: "Seoul, South Korea"
 location_en: "Seoul, South Korea"
@@ -37,8 +37,8 @@ highlights:
   - number: "3+ Lead Works"
     label: "Top Research Projects"
     label_en: "Top Research Projects"
-    desc: "YeTI (ECCV '26), TigerESR (Extreme SR), DAKC (Unified Restoration)"
-    desc_en: "YeTI (ECCV '26), TigerESR (Extreme SR), DAKC (Unified Restoration)"
+    desc: "YeTI (ECCV '26), Extreme SR (ACK '25), DAKC (Unified Restoration)"
+    desc_en: "YeTI (ECCV '26), Extreme SR (ACK '25), DAKC (Unified Restoration)"
 
 core_competencies:
   - title: "Diffusion & Generative Models"
