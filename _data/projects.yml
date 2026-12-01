@@ -73,7 +73,7 @@
   category: "Multimodal Diffusion · 16x Super-Resolution"
   category_en: "Multimodal Diffusion · 16x Super-Resolution"
   filter_categories: "publication diffusion restoration multimodal"
-  period: "2025.09 - Present"
+  period: "2025.09 - 2025.11"
   featured: true
   thumbnail_icon: "fa-solid fa-wand-magic-sparkles"
   teaser_image: "/assets/img/teaser_XSR.png"
@@ -139,7 +139,7 @@
   category: "Unified Image Restoration"
   category_en: "Unified Image Restoration"
   filter_categories: "publication restoration"
-  period: "2026.03 - Present"
+  period: "2026.03 - 2026.11"
   featured: true
   thumbnail_icon: "fa-solid fa-sliders"
   teaser_image: "/assets/img/teaser_DAKC.png"
