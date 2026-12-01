@@ -9,13 +9,13 @@ work_experience:
     description: "생성형 AI(Diffusion Model), 저수준 비전(Low-Level Vision) 및 멀티모달 초해상도/노이즈 모델링 연구"
     description_en: "Research on Generative AI (Diffusion Models), Low-Level Vision, and Multimodal Super-Resolution & Noise Modeling"
     achievements:
-      - "Clean 영상 없이 단 2장의 버스트 노이즈 영상으로 실제 sRGB 센서 노이즈를 생성하는 1-Step DiT 프레임워크 YeTI 제안 (🎉 ECCV 2026 Accepted, Poster, 공동1저자)"
-      - "16배 초고배율 영상 복원에서 디퓨전 환각을 억제하는 검색 증강 기반 비전-언어 디퓨전 프레임워크 제안 (🏆 ACK 2025 게재 및 우수논문상, 제1저자)"
+      - "Clean 영상 없이 단 2장의 버스트 노이즈 영상으로 실제 sRGB 센서 노이즈를 생성하는 1-Step DiT 프레임워크 YeTI 제안 (🎉 ECCV 2026 Accepted, Poster, 공동 1저자)"
+      - "16배 초고배율 영상 복원에서 디퓨전 환각을 억제하는 검색 증강 기반 비전-언어 디퓨전 프레임워크 공동 연구 (🏆 ACK 2025 게재 및 우수논문상, Co-Author)"
       - "8x NVIDIA RTX A6000 GPU 클러스터 기반 분산 학습 파이프라인 및 W&B 실험 로깅 환경 운영"
     achievements_en:
       - "Proposed YeTI, a 1-step DiT framework generating real sRGB sensor noise from only two burst noisy images without clean ground truth (🎉 ECCV 2026 Accepted, Poster, Co-First Author)"
-      - "Proposed a retrieval-augmented multimodal diffusion framework suppressing hallucination in 16x extreme super-resolution (🏆 ACK 2025 Published & Outstanding Paper Award, First Author)"
-      - "Maintained distributed multi-GPU training pipelines (8x NVIDIA RTX A6000) and automated W&B experiment tracking systems"
+      - "Co-developed a retrieval-augmented multimodal diffusion framework suppressing hallucination in 16x extreme super-resolution (🏆 ACK 2025 Published & Outstanding Paper Award, Co-Author)"
+      - "Maintained distributed multi-GPU training pipelines (8x NVIDIA RTX A6000) and W&B experiment tracking workflows"
 
   - role: "Research Student / B.S. Graduate Researcher"
     role_en: "Undergraduate Research Assistant"
@@ -54,7 +54,7 @@ education:
     school: "서강대학교 (Sogang University)"
     school_en: "Sogang University"
     period: "2016.03 - 2024.02"
-    gpa: "3.07 / 4.5"
+    gpa: "2.77 / 4.3"
     details:
       - "신호 및 시스템, 디지털 영상처리, 통신시스템, 컴퓨터 구조 전공"
       - "학사 학위 논문: Domain Adaptive Semantic Segmentation Algorithm Robust to Changes in Camera Characteristics"

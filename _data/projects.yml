@@ -79,8 +79,8 @@
   teaser_image: "/assets/img/teaser_XSR.png"
   teaser_caption: "Fig 1. 16배 극저해상도(LR) 입력으로부터 검색 증강 기반 멀티모달 토큰을 통해 정밀한 디테일을 복원한 결과 시각화"
   teaser_caption_en: "Fig 1. Visualization of the proposed framework reconstructing fine high-frequency details from 16x extreme LR inputs via retrieval-guided multimodal tokens"
-  badge: "🏆 ACK 2025 게재 및 우수논문상 (First Author)"
-  badge_en: "🏆 ACK 2025 Published & Outstanding Paper Award (First Author)"
+  badge: "🏆 ACK 2025 게재 및 우수논문상 (Co-Author)"
+  badge_en: "🏆 ACK 2025 Published & Outstanding Paper Award (Co-Author)"
   short_desc: "극단적인 16배 초해상도(Extreme SR) 환경에서 T2I 디퓨전의 환각(Hallucination)과 의미 왜곡을 억제하기 위해, 듀얼 스케일 검색(DSIR)과 라우팅 어텐션(RCA) 멀티모달 토큰으로 디퓨전 생성을 정밀 제어합니다."
   short_desc_en: "A multimodal framework steering diffusion generation with dual-scale retrieval (DSIR) and routed cross-attention (RCA) tokens to suppress hallucination and semantic drift in 16x extreme super-resolution."
   tags:
@@ -170,9 +170,9 @@
       value_en: "SOTA PSNR/SSIM"
   details:
     problem: >
-      실제 환경에서는 비, 안개, 센서 노이즈 등 복합적인 열화가 발생하지만, 기존 딥러닝 복원 모델은 태스크마다 개별 대형 모델을 따로 구축해야 하므로 온디바이스 및 실시간 서빙 시 메모리 및 연산 부담이 컸습니다.
+      실제 환경에서는 비, 안개, 센서 노이즈 등 복합적인 열화가 발생하지만, 기존 딥러닝 복원 모델은 태스크마다 개별 대형 모델을 따로 구축해야 하므로 경량 추론 환경에서 메모리 및 연산 부담이 컸습니다.
     problem_en: >
-      In real-world environments, images suffer from complex composite degradations (rain, haze, sensor noise). Conventional deep learning approaches require training and maintaining separate, bulky models for each degradation task, posing severe memory and computational bottlenecks for edge devices and real-time inference.
+      In real-world environments, images suffer from complex composite degradations (rain, haze, sensor noise). Conventional deep learning approaches require training and maintaining separate, bulky models for each degradation task, posing severe memory and computational bottlenecks for resource-constrained inference.
     solution: >
       1. 입력 영상의 열화 패턴을 스스로 판별하고 이에 대응하는 복원 커널을 동적으로 조회하는 Degradation-Aware Kernel Codebook 설계.<br>
       2. 가벼운 인코더-디코더 구조에 코드북 커널을 적응형으로 주입하여 단일 모델로 멀티 태스크 복원 수행.
@@ -183,10 +183,10 @@
     architecture_en: "Degraded Input → Degradation Feature Extractor → Dynamic Kernel Codebook Lookup → Adaptive Restoration Autoencoder → Restored Clean Image"
     results:
       - "기존 작업별 SOTA 모델 대비 약 30%의 파라미터 크기만으로 Denoising, Deraining, Dehazing 전 영역에서 최고 수준의 PSNR/SSIM 달성"
-      - "경량화 및 통합 아키텍처를 통한 단일 모델 프로덕션 배포 용이성 극대화"
+      - "경량화 및 통합 아키텍처를 통해 단일 모델로 다중 열화 복원을 효율적으로 수행"
     results_en:
       - "Achieved top-tier PSNR/SSIM across denoising, deraining, and dehazing with only ~30% parameter footprint compared to task-specific SOTA baselines"
-      - "Maximized real-time deployment efficiency with a unified lightweight architecture suitable for resource-constrained edge systems"
+      - "Improved inference efficiency across multiple restoration tasks with a single compact, unified architecture"
   links:
     github: ""
     demo: "#"
