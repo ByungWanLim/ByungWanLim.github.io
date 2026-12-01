@@ -351,7 +351,7 @@ function initEmailCopy() {
   if (!copyBtn) return;
 
   copyBtn.addEventListener('click', () => {
-    const email = copyBtn.getAttribute('data-email') || 'pook0612@hanyang.ac.kr';
+    const email = copyBtn.getAttribute('data-email') || 'pook0612@gmail.com';
     const isEn = document.documentElement.getAttribute('lang') === 'en';
     const successMsg = isEn 
       ? `Email address copied to clipboard! (${email})` 
