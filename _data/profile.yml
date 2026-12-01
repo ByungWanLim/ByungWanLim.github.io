@@ -10,11 +10,11 @@ photo: "/assets/img/profile.png"
 tagline: "Diffusion 기반 Image Restoration, Extreme-Scale Super-Resolution 및 실세계 노이즈 생성 모델을 연구하는 딥러닝 연구원 & AI 엔지니어입니다."
 tagline_en: "Deep Learning Researcher & AI Engineer specializing in Diffusion-based Image Restoration, Extreme-Scale Super-Resolution, and Real-World Noise Generation Models."
 bio: >
-  한양대학교 컴퓨터소프트웨어학과 석사과정(지도교수: 김태현 교수님)에서 Diffusion Models, Generative Priors, Multi-Modal Learning 및 Low-Level Vision(Image Denoising, Super-Resolution, Unified Restoration)을 집중 연구하고 있습니다.
-  ECCV 2026 논문(YeTI, 공동 1저자)과 Extreme-Scale SR 연구(ACK 2025 우수논문상, Co-Author) 등을 통해 모델 아키텍처 설계부터 Multi-GPU 분산 학습, 재현 가능한 실험 파이프라인 구축까지 연구 전 과정을 수행해왔습니다.
+  한양대학교 컴퓨터소프트웨어학과 석사과정(지도교수: 김태현 교수님)에서 Diffusion Models, Generative Priors, Multi-Modal Learning 및 Low-Level Vision(Image Denoising, Super-Resolution, All-in-One Restoration)을 집중 연구하고 있습니다.
+  ECCV 2026 논문(YeTI, 공동 1저자), 다중 열화 통합 복원 연구(DAKC, ACK 2026 우수논문상, 제1저자), Extreme-Scale SR 연구(ACK 2025 우수논문상, Co-Author) 등을 통해 모델 아키텍처 설계부터 Multi-GPU 분산 학습, 재현 가능한 실험 파이프라인 구축까지 연구 전 과정을 수행해왔습니다.
 bio_en: >
-  As a Master's student in the Department of Computer Science at Hanyang University (Advised by Prof. Tae Hyun Kim), I conduct in-depth research on Diffusion Models, Generative Priors, Multi-Modal Learning, and Low-Level Vision (Image Denoising, Super-Resolution, Unified Restoration).
-  Through works including an ECCV 2026 publication (YeTI, Co-First Author) and extreme-scale SR research (ACK 2025 Outstanding Paper Award, Co-Author), I have built end-to-end research workflows spanning model architecture design, multi-GPU distributed training, and reproducible experiment pipelines.
+  As a Master's student in the Department of Computer Science at Hanyang University (Advised by Prof. Tae Hyun Kim), I conduct in-depth research on Diffusion Models, Generative Priors, Multi-Modal Learning, and Low-Level Vision (Image Denoising, Super-Resolution, All-in-One Restoration).
+  Through works including an ECCV 2026 publication (YeTI, Co-First Author), unified multi-degradation restoration (DAKC, ACK 2026 Outstanding Paper Award, First Author), and extreme-scale SR research (ACK 2025 Outstanding Paper Award, Co-Author), I have built end-to-end research workflows spanning model architecture design, multi-GPU distributed training, and reproducible experiment pipelines.
 
 location: "Seoul, South Korea"
 location_en: "Seoul, South Korea"

@@ -10,10 +10,12 @@ work_experience:
     description_en: "Research on Generative AI (Diffusion Models), Low-Level Vision, and Multimodal Super-Resolution & Noise Modeling"
     achievements:
       - "Clean 영상 없이 단 2장의 버스트 노이즈 영상으로 실제 sRGB 센서 노이즈를 생성하는 1-Step DiT 프레임워크 YeTI 제안 (🎉 ECCV 2026 Accepted, Poster, 공동 1저자)"
+      - "단일 경량 오토인코더와 동적 커널 코드북으로 다중 열화(Denoise/Derain/Dehaze)를 통합 복원하는 DAKC 프레임워크 제안 (🏆 ACK 2026 게재 및 우수논문상, 제1저자)"
       - "16배 초고배율 영상 복원에서 디퓨전 환각을 억제하는 검색 증강 기반 비전-언어 디퓨전 프레임워크 공동 연구 (🏆 ACK 2025 게재 및 우수논문상, Co-Author)"
       - "8x NVIDIA RTX A6000 GPU 클러스터 기반 분산 학습 파이프라인 및 W&B 실험 로깅 환경 운영"
     achievements_en:
       - "Proposed YeTI, a 1-step DiT framework generating real sRGB sensor noise from only two burst noisy images without clean ground truth (🎉 ECCV 2026 Accepted, Poster, Co-First Author)"
+      - "Proposed DAKC, a degradation-adaptive dynamic kernel codebook autoencoder for unified multi-degradation image restoration (🏆 ACK 2026 Published & Outstanding Paper Award, First Author)"
       - "Co-developed a retrieval-augmented multimodal diffusion framework suppressing hallucination in 16x extreme super-resolution (🏆 ACK 2025 Published & Outstanding Paper Award, Co-Author)"
       - "Maintained distributed multi-GPU training pipelines (8x NVIDIA RTX A6000) and W&B experiment tracking workflows"
 
@@ -41,13 +43,13 @@ education:
     period: "2025.03 - Present"
     gpa: "4.14 / 4.5"
     details:
-      - "연구 분야: Deep Learning, Diffusion Models, Image Restoration, Multi-Modal Vision"
+      - "연구 분야: Deep Learning, Multimodal / Vision-Language Models, Diffusion-Based Image Restoration, Realistic Noise Generation"
       - "지도교수: 김태현 교수님 (Prof. Tae Hyun Kim)"
-      - "석사 학위 논문: YeTI: You Only Need Two Noisy Images for Real-World sRGB Noise Generation"
+      - "석사 학위 논문: Degradation-Adaptive Kernel Codebook for All-in-One Image Restoration"
     details_en:
-      - "Research Areas: Deep Learning, Diffusion Models, Image Restoration, Multi-Modal Vision"
+      - "Research Areas: Deep Learning, Multimodal / Vision-Language Models, Diffusion-Based Image Restoration, Realistic Noise Generation"
       - "Advisor: Prof. Tae Hyun Kim"
-      - "M.S. Thesis: YeTI: You Only Need Two Noisy Images for Real-World sRGB Noise Generation"
+      - "M.S. Thesis: Degradation-Adaptive Kernel Codebook for All-in-One Image Restoration"
 
   - degree: "전자공학과 학사 (B.S. in Electronic Engineering)"
     degree_en: "B.S. in Electronic Engineering"
@@ -64,7 +66,7 @@ education:
 
 publications:
   - title: "YeTI: You Only Need Two Noisy Images for Real-World sRGB Noise Generation"
-    authors: "Jaekyun Ko*, Byung Wan Lim*, Soomin Lee, Dongjin Kim, Tae Hyun Kim†"
+    authors: "Jaekyun Ko*, Byung Wan Lim*, Soomin Lee, DongJin Kim, Tae Hyun Kim†"
     venue: "European Conference on Computer Vision (ECCV) 2026"
     status: "🎉 Accepted & Poster"
     badge: "🎉 ECCV 2026"
@@ -73,21 +75,21 @@ publications:
     desc: "동일 씬의 단 2장 버스트 노이즈 영상만으로 Reconstruction Autoencoder와 1-Step Consistency DiT를 통해 센서 노이즈를 완벽 분리 및 합성하는 SOTA 프레임워크."
     desc_en: "A SOTA framework disentangling and synthesizing real sensor noise from just two burst images via Reconstruction Autoencoder and 1-Step Consistency DiT."
 
-  - title: "Diffusion-based Vision-Language Retrieval Alignment for Single-Image XSR"
-    authors: "Byung Wan Lim*, Jaekyun Ko*, Donglin Kim, Dain Lee, Tae Hyun Kim†"
-    venue: "한국정보처리학회 추계학술대회(ACK) 2025, 한국정보처리학회(KIPS), 대한민국 (2025. 11)"
-    status: "게재 및 우수논문상 확정"
-    badge: "🏆 ACK 2025"
-    desc: "16배 초고해상도 복원에서 T2I 디퓨전의 환각을 해결하기 위한 듀얼 스케일 레퍼런스 검색(DSIR) 및 라우팅 어텐션(RCA) 기반 멀티모달 복원 프레임워크."
-    desc_en: "A multimodal framework solving hallucination in 16x extreme super-resolution via dual-scale reference retrieval (DSIR) and routed cross-attention (RCA)."
-
   - title: "다중 열화 영상 복원을 위한 열화 적응형 동적 커널 코드북 기반 오토인코더"
-    authors: "Byung Wan Lim*, Jaekyun Ko*, Tae Hyun Kim†"
+    authors: "Byung Wan Lim, Jaekyun Ko, Tae Hyun Kim†"
     venue: "한국정보처리학회 추계학술대회(ACK) 2026, 한국정보처리학회(KIPS), 대한민국 (2026. 11)"
-    status: "게재 및 우수논문상 확정"
+    status: "게재 및 우수논문상"
     badge: "🏆 ACK 2026"
     desc: "Denoising, Deraining, Dehazing 등 다중 저수준 비전 복원 작업을 단 하나의 경량 오토인코더와 동적 커널 코드북으로 처리하는 통합 모델."
     desc_en: "A unified model handling denoising, deraining, and dehazing with a single compact autoencoder and dynamic kernel codebooks."
+
+  - title: "Diffusion-based Vision-Language Retrieval Alignment for Single-Image XSR"
+    authors: "Dain Lee, Jae Kyun Ko, Byung Wan Lim, Tae Hyun Kim†"
+    venue: "한국정보처리학회 추계학술대회(ACK) 2025, 한국정보처리학회(KIPS), 대한민국 (2025. 11)"
+    status: "게재 및 우수논문상"
+    badge: "🏆 ACK 2025"
+    desc: "16배 초고해상도 복원에서 T2I 디퓨전의 환각을 해결하기 위한 듀얼 스케일 레퍼런스 검색(DSIR) 및 라우팅 어텐션(RCA) 기반 멀티모달 복원 프레임워크."
+    desc_en: "A multimodal framework solving hallucination in 16x extreme super-resolution via dual-scale reference retrieval (DSIR) and routed cross-attention (RCA)."
 
   - title: "Machine Learning Prediction of Transient Versus Long-Term Levothyroxine Treatment Trajectories in Very Low Birth Weight Infants: A Nationwide Cohort Study"
     authors: "Jinjoo Choi*, Daehyun Kim*, Byung Wan Lim, Jae Yoon Na†, Tae Hyun Kim†, Hyun-Kyung Park†"
@@ -111,8 +113,8 @@ awards:
     competition: "한국정보처리학회 2025 추계학술대회 (ACK 2025)"
     competition_en: "Korea Information Processing Society (ACK 2025)"
     date: "2025.11"
-    desc: "생성형 딥러닝 기반의 영상 품질 향상 및 노이즈 모델링 관련 우수 연구 성과 인정"
-    desc_en: "Recognized for outstanding research achievement in generative deep learning for image enhancement & noise modeling"
+    desc: "확산 모델 기반 비전-언어 검색 정렬을 통한 단일 이미지 초해상화(XSR) 연구 성과 인정"
+    desc_en: "Recognized for research on diffusion-based vision-language retrieval alignment for single-image extreme super-resolution (XSR)"
 
   - title: "3위 (3rd Place / 우수상)"
     title_en: "3rd Place (Excellence Award)"
@@ -123,9 +125,6 @@ awards:
     desc_en: "Developed precision vessel detection models under harsh environmental conditions (waves, clouds) in remote sensing imagery"
 
 personal_projects:
-  - title: "극소 저출생 체중아 레보티록신 치료 궤적 예측 머신러닝 연구"
-    title_en: "ML Prediction of Levothyroxine Treatment Trajectories in VLBW Infants"
-    period: "2025.07 - Present"
   - title: "Depth-wise Convolution 기반 Self-Attention을 활용한 3D Reconstruction Head 구조 개선"
     title_en: "3D Reconstruction Head Improvement via Depth-wise Conv Self-Attention"
     period: "2024.03 - 2024.06"
@@ -144,6 +143,6 @@ personal_projects:
   - title: "One-Shot Classifier 데이터 전처리 및 파이프라인 개발"
     title_en: "One-Shot Classifier Data Preprocessing & Pipeline Development"
     period: "2023.03 - 2023.06"
-  - title: "수중 음향 통신 신뢰성 및 데이터 분류를 위한 머신러닝 적용"
-    title_en: "Machine Learning for Underwater Acoustic Communication Reliability & Classification"
+  - title: "음향 통신 신뢰성 및 데이터 분류를 위한 머신러닝 적용"
+    title_en: "Machine Learning for Acoustic Communication Reliability & Classification"
     period: "2021.09 - 2022.06"
