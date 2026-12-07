@@ -34,6 +34,12 @@
           <span class="lang-ko">이메일</span>
           <span class="lang-en">Email</span>
         </a>
+        {% if site.data.profile.github %}
+        <a href="{{ site.data.profile.github }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          <i class="fa-brands fa-github"></i>
+          <span>GitHub</span>
+        </a>
+        {% endif %}
         <a href="{{ site.data.profile.linkedin }}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
           <i class="fa-brands fa-linkedin"></i>
           <span>LinkedIn</span>

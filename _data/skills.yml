@@ -29,8 +29,8 @@ categories:
         desc: "Extreme-scale x16 SR, Real-world sRGB Denoising, DAKC 통합 이미지 복원(Denoise/Derain/Dehaze)"
         desc_en: "Extreme-scale 16x SR, Real-world sRGB Denoising, DAKC Unified Restoration (Denoise/Derain/Dehaze)"
 
-  - name: "Research Tools & Infrastructure"
-    name_en: "Research Tools & Infrastructure"
+  - name: "Deployment, Retrieval & Infrastructure"
+    name_en: "Deployment, Retrieval & Infrastructure"
     icon: "fa-solid fa-server"
     skills:
       - name: "Weights & Biases (W&B)"
@@ -41,8 +41,8 @@ categories:
       - name: "Multi-GPU Distributed Computing"
         level: "Proficient"
         percentage: 80
-        desc: "8x NVIDIA RTX A6000 클러스터 환경 최적화, 메모리 절감 및 병렬 분산 학습"
-        desc_en: "8x NVIDIA RTX A6000 cluster optimization, memory footprint reduction & distributed parallel training"
+        desc: "8× RTX A6000 클러스터 환경 최적화, 메모리 절감 및 병렬 분산 학습"
+        desc_en: "8× RTX A6000 cluster optimization, memory footprint reduction & distributed parallel training"
       - name: "Faiss & Vector Retrieval"
         level: "Proficient"
         percentage: 78

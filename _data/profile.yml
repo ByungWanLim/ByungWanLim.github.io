@@ -59,6 +59,6 @@ core_competencies:
     icon: "fa-solid fa-eye"
   - title: "Multi-GPU Training & Experiment Infra"
     title_en: "Multi-GPU Training & Experiment Infra"
-    desc: "PyTorch Lightning, 8x NVIDIA A6000 분산 학습(DDP), Weights & Biases 실험 관리, Docker 연구 환경 구축"
-    desc_en: "PyTorch Lightning, 8x NVIDIA A6000 distributed training (DDP), Weights & Biases experiment tracking, Docker research environments"
+    desc: "PyTorch Lightning, 8× RTX A6000 분산 학습(DDP), Weights & Biases 실험 관리, Docker 연구 환경 구축"
+    desc_en: "PyTorch Lightning, 8× RTX A6000 distributed training (DDP), Weights & Biases experiment tracking, Docker research environments"
     icon: "fa-solid fa-server"

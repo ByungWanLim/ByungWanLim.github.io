@@ -86,6 +86,11 @@
             <a href="mailto:{{ site.data.profile.email }}" class="hero-circle-btn" aria-label="Email" title="Email: {{ site.data.profile.email }}">
               <i class="fa-solid fa-envelope"></i>
             </a>
+            {% if site.data.profile.github %}
+            <a href="{{ site.data.profile.github }}" target="_blank" rel="noopener noreferrer" class="hero-circle-btn" aria-label="GitHub" title="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            {% endif %}
             <a href="{{ site.data.profile.linkedin }}" target="_blank" rel="noopener noreferrer" class="hero-circle-btn" aria-label="LinkedIn" title="LinkedIn">
               <i class="fa-brands fa-linkedin-in"></i>
             </a>
