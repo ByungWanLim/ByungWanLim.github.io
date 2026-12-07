@@ -39,7 +39,7 @@
           <span>LinkedIn</span>
         </a>
         {% if site.data.profile.phone %}
-        <a href="tel:{{ site.data.profile.phone }}" class="btn btn-secondary">
+        <a href="tel:{{ site.data.profile.phone_tel | default: '+821027801081' }}" class="btn btn-secondary">
           <i class="fa-solid fa-phone"></i>
           <span class="lang-ko">전화</span>
           <span class="lang-en">Phone</span>

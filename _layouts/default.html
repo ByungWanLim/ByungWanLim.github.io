@@ -30,7 +30,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20261201_1">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v=20261207_1">
 
   <!-- Theme & Language init script to prevent FOUC -->
   <script>
@@ -74,9 +74,9 @@
       </button>
 
       <div class="modal-header">
-        <span id="modal-badge" class="badge modal-badge">Featured AI Project</span>
-        <h3 id="modal-title" class="modal-title">Project Title</h3>
-        <p id="modal-subtitle" class="modal-subtitle">Subtitle & Period</p>
+        <span id="modal-badge" class="badge modal-badge"></span>
+        <h3 id="modal-title" class="modal-title"></h3>
+        <p id="modal-subtitle" class="modal-subtitle"></p>
       </div>
 
       <div class="modal-section">
@@ -128,12 +128,12 @@
       </div>
 
       <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
-        <a id="modal-paper-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+        <a id="modal-paper-link" href="https://arxiv.org/abs/2607.09193" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="display: none;">
           <i class="fa-solid fa-file-lines"></i>
           <span class="lang-ko">논문 보기 (arXiv)</span>
           <span class="lang-en">View Paper (arXiv)</span>
         </a>
-        <a id="modal-github-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+        <a id="modal-github-link" href="https://github.com/ByungWanLim/YeTI" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="display: none;">
           <i class="fa-brands fa-github"></i>
           <span class="lang-ko">GitHub 저장소 보기</span>
           <span class="lang-en">View GitHub Repository</span>
@@ -143,9 +143,9 @@
   </div>
 
   <!-- Toast Notification -->
-  <div id="toast-notification" class="toast-notification">
+  <div id="toast-notification" class="toast-notification" role="status" aria-live="polite">
     <i class="fa-solid fa-circle-check"></i>
-    <span class="toast-text">알림 메시지</span>
+    <span class="toast-text"></span>
   </div>
 
   <!-- Scripts -->

@@ -89,7 +89,7 @@
             <a href="{{ site.data.profile.linkedin }}" target="_blank" rel="noopener noreferrer" class="hero-circle-btn" aria-label="LinkedIn" title="LinkedIn">
               <i class="fa-brands fa-linkedin-in"></i>
             </a>
-            <a href="tel:{{ site.data.profile.phone }}" class="hero-circle-btn" aria-label="Phone" title="Phone: {{ site.data.profile.phone }}">
+            <a href="tel:{{ site.data.profile.phone_tel | default: '+821027801081' }}" class="hero-circle-btn" aria-label="Phone" title="Phone: {{ site.data.profile.phone }}">
               <i class="fa-solid fa-phone"></i>
             </a>
           </div>
@@ -106,7 +106,7 @@
               <span>ECCV 2026 Accepted</span>
             </div>
             <div class="showcase-author-tag">
-              Poster · Co-First Author
+              Poster (Malmö) · Co-First Author
             </div>
           </div>
 
@@ -114,8 +114,8 @@
           <div class="showcase-paper-info">
             <h3 class="showcase-paper-title">YeTI: You Only Need Two Noisy Images for Real-World sRGB Noise Generation</h3>
             <p class="showcase-paper-desc">
-              <span class="lang-ko">Clean 정답 영상 없이 단 2장의 버스트 영상으로 실제 센서 노이즈를 완벽 분리 및 합성하는 SOTA 프레임워크</span>
-              <span class="lang-en">A SOTA framework disentangling and synthesizing real sensor noise from just two burst images without clean ground truth</span>
+              <span class="lang-ko">Clean 정답 영상 없이 단 2장의 버스트 영상으로 실제 센서 노이즈를 분리·합성하는 SOTA 프레임워크 (SIDD KLD 0.0256 · AKLD 0.1108)</span>
+              <span class="lang-en">A SOTA framework disentangling and synthesizing real sensor noise from just two burst images without clean ground truth (SIDD KLD 0.0256 · AKLD 0.1108)</span>
             </p>
           </div>
 

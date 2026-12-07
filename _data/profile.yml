@@ -7,8 +7,8 @@ status_badge_en: "Multimodal Diffusion · Low-Level Vision Research"
 affiliation: "한양대학교 · 컴퓨터소프트웨어학과 (석사과정)"
 affiliation_en: "Hanyang University · Dept. of Computer Science (M.S.)"
 photo: "/assets/img/profile.png"
-tagline: "Diffusion 기반 Image Restoration, Extreme-Scale Super-Resolution 및 실세계 노이즈 생성 모델을 연구하는 딥러닝 연구원 & AI 엔지니어입니다."
-tagline_en: "Deep Learning Researcher & AI Engineer specializing in Diffusion-based Image Restoration, Extreme-Scale Super-Resolution, and Real-World Noise Generation Models."
+tagline: "영상 복원·검색 연구와 논문 재현·구현을 중심으로, Diffusion 기반 Image Restoration, Extreme-Scale Super-Resolution 및 실세계 노이즈 생성 모델을 연구하는 AI·컴퓨터 비전 연구원입니다."
+tagline_en: "AI & Computer Vision Researcher focused on image restoration, retrieval-augmented vision, and paper reproduction & implementation—specializing in diffusion-based restoration, extreme-scale super-resolution, and real-world noise generation."
 bio: >
   한양대학교 컴퓨터소프트웨어학과 석사과정(지도교수: 김태현 교수님)에서 Diffusion Models, Generative Priors, Multi-Modal Learning 및 Low-Level Vision(Image Denoising, Super-Resolution, All-in-One Restoration)을 집중 연구하고 있습니다.
   ECCV 2026 논문(YeTI, 공동 1저자), 다중 열화 통합 복원 연구(DAKC, ACK 2026 우수논문상, 제1저자), Extreme-Scale SR 연구(ACK 2025 우수논문상, Co-Author) 등을 통해 모델 아키텍처 설계부터 Multi-GPU 분산 학습, 재현 가능한 실험 파이프라인 구축까지 연구 전 과정을 수행해왔습니다.
@@ -19,7 +19,8 @@ bio_en: >
 location: "Seoul, South Korea"
 location_en: "Seoul, South Korea"
 email: "pook0612@gmail.com"
-phone: "+82) 010-2780-1081"
+phone: "+82 10-2780-1081"
+phone_tel: "+821027801081"
 github: "https://github.com/ByungWanLim"
 linkedin: "https://www.linkedin.com/in/byung-wan-lim-b851ba345/"
 

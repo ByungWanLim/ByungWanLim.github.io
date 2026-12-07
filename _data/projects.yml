@@ -12,8 +12,9 @@
   teaser_image: "/assets/img/teaser_YeTI.png"
   teaser_caption: "Fig 1. Clean 영상 의존성을 제거한 YeTI의 구조-노이즈 분리 및 1-Step 실세계 sRGB 노이즈 생성 프레임워크"
   teaser_caption_en: "Fig 1. Structure-noise disentanglement & 1-step real-world sRGB noise generation framework of YeTI eliminating clean ground-truth dependency"
-  badge: "🎉 ECCV 2026 Accepted (Poster, Co-First Author)"
-  badge_en: "🎉 ECCV 2026 Accepted (Poster, Co-First Author)"
+  badge: "🎉 ECCV 2026 Accepted (포스터 발표, Malmö · Co-First Author)"
+  badge_en: "🎉 ECCV 2026 Accepted (Poster, Malmö · Co-First Author)"
+  authors: "Jaekyun Ko*, Byung Wan Lim*, Soomin Lee, DongJin Kim, Tae Hyun Kim†"
   short_desc: "Clean 정답 영상이나 카메라 메타데이터 없이, 동일 씬의 단 2장 버스트 노이즈 영상만으로 실제 센서의 신호 의존적 sRGB 노이즈 분포를 정밀하게 생성하는 1-Step Diffusion 모델입니다."
   short_desc_en: "A 1-step diffusion model generating signal-dependent real-world sRGB noise distributions from only two burst noisy images of the same scene, without clean ground truth or camera metadata."
   tags:
@@ -25,10 +26,10 @@
     - "W&B"
     - "Multi-GPU"
   metrics:
-    - label: "SIDD 노이즈 품질 (KLD)"
-      label_en: "SIDD Noise Quality (KLD)"
-      value: "0.0256 (SOTA)"
-      value_en: "0.0256 (SOTA)"
+    - label: "SIDD KLD / AKLD"
+      label_en: "SIDD KLD / AKLD"
+      value: "0.0256 / 0.1108"
+      value_en: "0.0256 / 0.1108"
     - label: "Downstream Denoising"
       label_en: "Downstream Denoising"
       value: "37.09 dB (PSNR)"
@@ -62,8 +63,7 @@
       - "Surpassed real-noise supervised training performance (36.58 dB) with 37.09 dB PSNR on downstream denoising tasks (AP-BSN, MM-BSN) using synthesized pairs"
   links:
     paper: "https://arxiv.org/abs/2607.09193"
-    github: "https://github.com/ByungWanLim/YeTI-You-Only-Need-Two-Noisy-Images-for-Real-World-sRGB-Noise-Generation"
-    demo: "#"
+    github: "https://github.com/ByungWanLim/YeTI"
 
 - id: "xsr"
   title: "Diffusion-based Vision-Language Retrieval Alignment for Single-Image XSR"
@@ -79,8 +79,9 @@
   teaser_image: "/assets/img/teaser_XSR.png"
   teaser_caption: "Fig 1. 16배 극저해상도(LR) 입력으로부터 검색 증강 기반 멀티모달 토큰을 통해 정밀한 디테일을 복원한 결과 시각화"
   teaser_caption_en: "Fig 1. Visualization of the proposed framework reconstructing fine high-frequency details from 16x extreme LR inputs via retrieval-guided multimodal tokens"
-  badge: "🏆 ACK 2025 게재 및 우수논문상 (Co-Author)"
-  badge_en: "🏆 ACK 2025 Published & Outstanding Paper Award (Co-Author)"
+  badge: "🏆 ACK 2025 게재 및 우수논문상 (3rd Author)"
+  badge_en: "🏆 ACK 2025 Published & Outstanding Paper Award (3rd Author)"
+  authors: "Dain Lee, Jae Kyun Ko, Byung Wan Lim, Tae Hyun Kim†"
   short_desc: "극단적인 16배 초해상도(Extreme SR) 환경에서 T2I 디퓨전의 환각(Hallucination)과 의미 왜곡을 억제하기 위해, 듀얼 스케일 검색(DSIR)과 라우팅 어텐션(RCA) 멀티모달 토큰으로 디퓨전 생성을 정밀 제어합니다."
   short_desc_en: "A multimodal framework steering diffusion generation with dual-scale retrieval (DSIR) and routed cross-attention (RCA) tokens to suppress hallucination and semantic drift in 16x extreme super-resolution."
   tags:
@@ -129,7 +130,6 @@
       - "Delivered 0.090ms ultra-fast query retrieval across an 800,000-image vector database using GPU-accelerated Faiss indexing"
   links:
     github: ""
-    demo: "#"
 
 - id: "dakc"
   title: "DAKC : 다중 열화 영상 복원을 위한 열화 적응형 동적 커널 코드북 기반 오토인코더"
@@ -147,6 +147,7 @@
   teaser_caption_en: "Fig 1. DAKC: Lightweight (10.4M) unified restoration handling Derain/Dehaze/Denoise simultaneously in a single model with Pareto-optimal efficiency"
   badge: "🏆 ACK 2026 게재 및 우수논문상 (First Author)"
   badge_en: "🏆 ACK 2026 Published & Outstanding Paper Award (First Author)"
+  authors: "Byung Wan Lim, Jaekyun Ko, Tae Hyun Kim†"
   short_desc: "노이즈 제거(Denoising), 빗물 제거(Deraining), 안개 제거(Dehazing) 등 다채로운 저수준 비전 복원 작업을 단 하나의 경량 통합 프레임워크로 처리하는 커널 코드북 아키텍처입니다."
   short_desc_en: "An all-in-one restoration architecture handling multiple low-level vision tasks (denoising, deraining, dehazing) within a single compact model via degradation-aware dynamic kernel codebooks."
   tags:
@@ -165,10 +166,10 @@
       label_en: "Supported Tasks"
       value: "Denoise/Derain/Dehaze"
       value_en: "Denoise/Derain/Dehaze"
-    - label: "복원 성능"
-      label_en: "Restoration Quality"
-      value: "SOTA PSNR/SSIM"
-      value_en: "SOTA PSNR/SSIM"
+    - label: "3종 태스크 평균 PSNR"
+      label_en: "3-Task Avg. PSNR"
+      value: "32.71 dB (SOTA)"
+      value_en: "32.71 dB (SOTA)"
   details:
     problem: >
       실제 환경에서는 비, 안개, 센서 노이즈 등 복합적인 열화가 발생하지만, 기존 딥러닝 복원 모델은 태스크마다 개별 대형 모델을 따로 구축해야 하므로 경량 추론 환경에서 메모리 및 연산 부담이 컸습니다.
@@ -183,20 +184,19 @@
     architecture: "Degraded Input → Degradation Feature Extractor → Dynamic Kernel Codebook Lookup → Adaptive Restoration Autoencoder → Restored Clean Image"
     architecture_en: "Degraded Input → Degradation Feature Extractor → Dynamic Kernel Codebook Lookup → Adaptive Restoration Autoencoder → Restored Clean Image"
     results:
-      - "기존 작업별 SOTA 모델 대비 약 30%의 파라미터 크기만으로 Denoising, Deraining, Dehazing 전 영역에서 최고 수준의 PSNR/SSIM 달성"
+      - "기존 작업별 SOTA 모델 대비 약 30%의 파라미터 크기만으로 Denoising, Deraining, Dehazing 3종 태스크 평균 PSNR 32.71 dB 달성"
       - "경량화 및 통합 아키텍처를 통해 단일 모델로 다중 열화 복원을 효율적으로 수행"
     results_en:
-      - "Achieved top-tier PSNR/SSIM across denoising, deraining, and dehazing with only ~30% parameter footprint compared to task-specific SOTA baselines"
+      - "Achieved 32.71 dB average PSNR across denoising, deraining, and dehazing with only ~30% parameter footprint compared to task-specific SOTA baselines"
       - "Improved inference efficiency across multiple restoration tasks with a single compact, unified architecture"
   links:
     github: ""
-    demo: "#"
 
 - id: "pediatric-ml"
   title: "극소 저출생 체중아 레보티록신 치료 궤적 예측 머신러닝 연구"
-  title_en: "Machine Learning Prediction of Levothyroxine Treatment Trajectories in VLBW Infants"
-  subtitle: "Machine Learning Prediction of Levothyroxine Treatment Trajectories in VLBW Infants"
-  subtitle_en: "A Nationwide Cohort Study with Explainable AI Clinical Insights"
+  title_en: "Machine Learning Prediction of Transient Versus Long-Term Levothyroxine Treatment Trajectories in Very Low Birth Weight Infants: A Nationwide Cohort Study"
+  subtitle: "Machine Learning Prediction of Transient Versus Long-Term Levothyroxine Treatment Trajectories in Very Low Birth Weight Infants: A Nationwide Cohort Study"
+  subtitle_en: "Pediatric Research (Under Review) · Nationwide Cohort Study with Explainable AI"
   category: "Medical AI & Explainable AI (XAI)"
   category_en: "Medical AI & Explainable AI (XAI)"
   filter_categories: "publication medical xai"
@@ -206,8 +206,9 @@
   teaser_image: "/assets/img/VLBW.png"
   teaser_caption: "Fig 1. VLBW 극소 저출생 체중아 58개 임상 변수 기반 신경망 파이프라인 및 SHAP XAI 특성 중요도 분석"
   teaser_caption_en: "Fig 1. Neural network pipeline based on 58 clinical variables from VLBW cohort infants and SHAP XAI feature attribution analysis"
-  badge: "🏥 Pediatric Research Under Review (Co-Author)"
-  badge_en: "🏥 Pediatric Research Under Review (Co-Author)"
+  badge: "🏥 Pediatric Research Under Review (3rd Author)"
+  badge_en: "🏥 Pediatric Research Under Review (3rd Author)"
+  authors: "Jinjoo Choi*, Daehyun Kim*, Byung Wan Lim, Jae Yoon Na†, Tae Hyun Kim†, Hyun-Kyung Park†"
   short_desc: "전국 단위 대규모 신생아 코호트 데이터를 기반으로 극소 저출생 체중아의 일시적 vs 장기 갑상선 호르몬 치료 경로를 조기 예측하고, XAI(설명 가능한 AI)로 임상 기여 요인을 분석한 연구입니다."
   short_desc_en: "A clinical ML study predicting transient vs long-term thyroid hormone treatment pathways in very low birth weight (VLBW) infants using nationwide multicenter cohort data and explainable AI (XAI)."
   tags:
@@ -251,4 +252,3 @@
       - "Provided clinicians with transparent, interpretable evidence for biomarker prioritization via rigorous XAI attribution"
   links:
     github: ""
-    demo: "#"

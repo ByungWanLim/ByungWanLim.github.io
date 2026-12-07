@@ -18,6 +18,11 @@ categories:
         percentage: 82
         desc: "CLIP (ViT-H/14), OpenCLIP, BLIP-2, Routed Cross-Attention, Multi-token Generator"
         desc_en: "CLIP (ViT-H/14), OpenCLIP, BLIP-2, Routed Cross-Attention, Multi-token Generator"
+      - name: "VLM / LLM Fine-tuning & Hugging Face"
+        level: "Proficient"
+        percentage: 80
+        desc: "Hugging Face (Transformers, Diffusers, PEFT/LoRA) 기반 VLM·LLM 파인튜닝 및 멀티모달 정렬"
+        desc_en: "VLM/LLM fine-tuning and multimodal alignment with Hugging Face (Transformers, Diffusers, PEFT/LoRA)"
       - name: "Image Restoration & Super-Resolution"
         level: "Advanced"
         percentage: 90
@@ -48,6 +53,11 @@ categories:
         percentage: 78
         desc: "재현 가능한 딥러닝 연구 환경 컨테이너화, 원격 서버 클러스터 관리 및 자동화 스크립트"
         desc_en: "Reproducible research containerization, remote server cluster management & shell automation"
+      - name: "ONNX / TensorRT"
+        level: "Intermediate"
+        percentage: 72
+        desc: "ONNX 모델 변환, TensorRT 추론 그래프 최적화 및 경량화 추론 파이프라인 구축"
+        desc_en: "ONNX model export, TensorRT inference graph optimization, and lightweight inference pipelines"
 
   - name: "Programming & Scientific Computing"
     name_en: "Programming & Scientific Computing"

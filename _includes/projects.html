@@ -5,14 +5,55 @@
         <i class="fa-solid fa-book-bookmark"></i>
         <span>Research & Engineering</span>
       </div>
-      <h2 class="section-title">Publication & <span class="gradient-text">Projects.</span></h2>
+      <h2 class="section-title">Publication & <span class="gradient-text">Projects</span></h2>
       <p class="section-desc lang-ko">
-        국제 최고 권위 학회(ECCV) 게재 논문부터 대규모 멀티모달 생성 모델 및 실세계 복원 엔지니어링 프로젝트입니다.
+        CVPR·ECCV 등 국제 학회 및 저널 논문부터 대규모 멀티모달 생성 모델·영상 복원 연구 프로젝트입니다.
       </p>
       <p class="section-desc lang-en">
-        From top-tier international conference (ECCV) publications to large-scale multimodal generative models and real-world restoration systems.
+        From international conference & journal publications (CVPR, ECCV, Pediatric Research) to multimodal generative and image restoration research projects.
       </p>
     </div>
+
+    <!-- Publications List (CV-Aligned) -->
+    {% if site.data.experience.publications %}
+    <div class="pub-list-box">
+      <div class="pub-list-header">
+        <i class="fa-solid fa-file-lines" style="color: var(--accent-primary);"></i>
+        <span class="lang-ko">논문 목록 (Publications)</span>
+        <span class="lang-en">Publications</span>
+      </div>
+      <div class="pub-list-items">
+        {% for pub in site.data.experience.publications %}
+        <div class="pub-list-item">
+          <div class="pub-list-meta">
+            <span class="badge {% if pub.badge contains 'ECCV' %}badge-eccv{% endif %}">{{ pub.badge }}</span>
+            <span class="pub-list-status">
+              <span class="lang-ko">{{ pub.status }}</span>
+              <span class="lang-en">{{ pub.status_en | default: pub.status }}</span>
+            </span>
+          </div>
+          <h3 class="pub-list-title">{{ pub.title }}</h3>
+          <div class="pub-list-authors">{{ pub.authors | replace: "Byung Wan Lim", "<strong>Byung Wan Lim</strong>" }}</div>
+          <div class="pub-list-venue">{{ pub.venue }}</div>
+          {% if pub.paper_url or pub.code_url %}
+          <div class="pub-list-links">
+            {% if pub.paper_url %}
+            <a href="{{ pub.paper_url }}" target="_blank" rel="noopener noreferrer" class="pub-mini-link">
+              <i class="fa-solid fa-file-lines"></i> arXiv
+            </a>
+            {% endif %}
+            {% if pub.code_url %}
+            <a href="{{ pub.code_url }}" target="_blank" rel="noopener noreferrer" class="pub-mini-link">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+            {% endif %}
+          </div>
+          {% endif %}
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
 
     <!-- Projects Grid -->
     <div class="projects-grid">
@@ -39,6 +80,9 @@
             <span class="lang-ko">{{ project.subtitle }}</span>
             <span class="lang-en">{{ project.subtitle_en | default: project.subtitle }}</span>
           </div>
+          {% if project.authors %}
+          <div class="project-authors">{{ project.authors | replace: "Byung Wan Lim", "<strong>Byung Wan Lim</strong>" }}</div>
+          {% endif %}
           <p class="project-desc">
             <span class="lang-ko">{{ project.short_desc }}</span>
             <span class="lang-en">{{ project.short_desc_en | default: project.short_desc }}</span>

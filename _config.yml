@@ -1,7 +1,7 @@
 # Site Settings
-title: "임병완 | AI & Machine Learning Engineer Portfolio"
+title: "임병완 (Byung Wan Lim) | AI & Computer Vision Researcher"
 email: "pook0612@gmail.com"
-description: "AI / 머신러닝 / 데이터 엔지니어 포트폴리오 - 확장 가능한 머신러닝 파이프라인 및 딥러닝 모델 개발"
+description: "영상 복원·검색 연구, 논문 재현·구현 — Diffusion 기반 Image Restoration, Extreme-Scale Super-Resolution 및 실세계 노이즈 생성 연구 포트폴리오"
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://ByungWanLim.github.io" # the base hostname & protocol for your site
 author: "ByungWan Lim"

@@ -29,7 +29,7 @@
           {% for exp in site.data.experience.work_experience %}
           <div class="timeline-item">
             <div class="timeline-dot"></div>
-            <div class="timeline-period">{{ exp.period }} · <span class="lang-ko">{{ exp.location }}</span><span class="lang-en">{{ exp.location_en | default: exp.location }}</span></div>
+            <div class="timeline-period">{{ exp.period }} · {{ exp.location }}</div>
             <h4 class="timeline-title">
               <span class="lang-ko">{{ exp.role }}</span>
               <span class="lang-en">{{ exp.role_en | default: exp.role }}</span>
